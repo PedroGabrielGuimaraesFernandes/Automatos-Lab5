@@ -1,0 +1,20 @@
+# Automato Finito Nao Deterministico com epsilon
+# L(N) = (a|b)*ab
+
+# Alfabeto
+A a b
+
+# Estados
+Q A B C
+
+# Estado inicial
+q A
+
+# Estados finais
+F C
+
+# Transicoes
+T A e B
+T A a A
+T B b C
+T C a C

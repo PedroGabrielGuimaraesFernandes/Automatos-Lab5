@@ -1,0 +1,19 @@
+# Automato Finito Nao Deterministico equivalente sem epsilon
+
+# Alfabeto
+A a b 
+
+# Estados
+Q A B C 
+
+# Estado inicial
+q A
+
+# Estados finais
+F C 
+
+# Transicoes
+T A a A
+T A b C
+T B b C
+T C a C
