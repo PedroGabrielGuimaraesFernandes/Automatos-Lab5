@@ -1,0 +1,23 @@
+# AFND-ε: Cadeia de ε-transições
+# Reconhece strings com número par de 'a's
+
+# Alfabeto
+A a
+
+# Estados
+Q S T U V
+
+# Estado inicial
+q S
+
+# Estados finais
+F V
+
+# Transicoes
+T S e T
+T T e U
+T U e V
+T S a S
+T T a T
+T U a U
+T V a V

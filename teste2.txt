@@ -1,0 +1,20 @@
+# AFND-ε: Estado inicial pode ir para final via ε
+# Reconhece strings vazias e strings que terminam com "a"
+
+# Alfabeto
+A a b
+
+# Estados
+Q P Q R
+
+# Estado inicial
+q P
+
+# Estados finais
+F R
+
+# Transicoes
+T P e R
+T P a Q
+T Q a R
+T Q b Q
